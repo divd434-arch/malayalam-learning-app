@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386832040995",
+    "project_id": "malayalam-learning-app-a2807",
+    "storage_bucket": "malayalam-learning-app-a2807.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386832040995:android:70a6d6f74a939b578c1d96",
+        "android_client_info": {
+          "package_name": "com.example.malayalam_learning_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQlQMR7A2QPxr7ZgyPbROadFv-gPm63vo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
